@@ -24,13 +24,6 @@
         "planning",
         "development-workflow",
         "claude-code"
-      ],
-      "commands": [
-        "./commands/research.md",
-        "./commands/spec.md",
-        "./commands/plan.md",
-        "./commands/tasks.md",
-        "./commands/execute.md"
       ]
     }
   ]
