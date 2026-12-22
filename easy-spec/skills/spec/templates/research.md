@@ -21,6 +21,12 @@ Input: [input.md](input.md) · Status: <draft | complete | blocked>
 - ⚠️ <assumption, needs check>
 - ❌ <gap, unknown>
 
+## Conflicts
+
+<!-- Where the input, docs, and code disagree. Write "none" if they agree. -->
+
+- <A> says <X> (`<ref>`), <B> says <Y> (`<ref>`). Use: <X, because ...> or ❌ ask the user
+
 ## Decision matrix
 
 | Option | Pros | Cons | Effort | Pick |
