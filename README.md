@@ -43,6 +43,7 @@ Reads the code the change touches, picks a tier, states why, then writes only th
 
 - **Where docs go**: next to the given `input.md`, or `docs/tasks/<YYYY-MM-DD>-<slug>/` for free text.
 - **Proposal gate**: medium and big stop after `proposal.md`: a short summary with unclear or risky points highlighted, then `AskUserQuestion` for the direction and each open decision. Answers go back into `proposal.md`.
+- **Success check**: every spec names how we know it worked (test, command, or number to beat) and what must not change. If success is a number to beat, the approach stays open.
 - **HITL markers**: points where a human must check before work continues. `validation.md` has exact commands and expected results per marker.
 - **Delegation markers** in `tasks.md`: `[low-dev]` haiku, `[mid-dev]` sonnet, `[high-dev]` opus; `[P]` for parallel tasks.
 - **Design**: follows the project's own rules first (`CLAUDE.md`, `AGENTS.md`, `ARCHITECTURE.md`). Otherwise KISS, understandable at 3 AM during an incident. Each complex part (layer, pattern, cache, new dependency) needs a `Why complex` line tied to a real use case; `design.md` lists them in a complexity budget table.

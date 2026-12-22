@@ -2,6 +2,13 @@
 
 Tier: <smol | medium | big> · Date: <YYYY-MM-DD> · Proposal: [proposal.md](proposal.md) <!-- medium/big only -->
 
+## Success check
+
+<!-- smol only. medium/big: delete this section, it is in proposal.md. -->
+
+- Check: `<test / command>` → <expected result>. Today: <value, or "n/a">
+- Must not change: <API, output, data, existing tests>
+
 ## Data flow
 
 <!-- 3–7 parts. Input on the left, output on the right. Name real components. -->

@@ -6,6 +6,8 @@ Format: `- [ ] T<NNN> [<agent>] [P?] <what>`: `<files>`
 - Agent: `[low-dev]` haiku, `[mid-dev]` sonnet, `[high-dev]` opus. Effort: medium for all.
 - `[P]`: can run in parallel (different files, no dependency).
 - `HITL-n`: stop, ask the human, continue only after the check passes.
+- Tests: each task runs only the tests for what it changed, once. The full suite runs once, at
+  the end. Risky task (migration, data loss, concurrency)? Check as much as needed.
 
 ## Phase 1: Setup
 

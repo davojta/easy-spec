@@ -35,6 +35,22 @@ KISS. A tired developer must understand the design at 3 AM during an incident.
   The same reason goes into the code as a short comment when it is implemented.
 - No justification, no complexity. Cut it.
 
+## Success check (every tier)
+
+Say how we will know the change worked, before saying how to build it.
+
+- Name the check: a test, a command, or a number to beat. Add today's value if there is one;
+  run the command to get it. Not run? Mark it ⚠️.
+- Name what must not change: public API, output, data, existing tests.
+- Only a human can judge it (looks, wording)? Say who looks at what.
+- It lives in one place: the plan (simple), `design.md` (smol), `proposal.md` (medium, big).
+
+**Scored change**: success is a number to beat (speed, accuracy, size). Fix the goal, the check,
+and the limits. Leave the approach open, so a better one can win:
+
+- `Types: critical path` lists only signatures that must stay as they are.
+- `Stages` are: measure, try, keep a change only if the number is clearly better and tests pass.
+
 ## 1. Pick the tier
 
 Read the code the change touches. Estimate files and modules. Pick the tier by the
@@ -65,8 +81,8 @@ Set `parent:` when the change belongs to an umbrella task.
 
 ### simple
 
-Call `EnterPlanMode`. The plan has: goal (1 line), files to change, the steps, and
-one test to add or run. No docs on disk.
+Call `EnterPlanMode`. The plan has: goal (1 line), success check, files to change, the
+steps, and one test to add or run. No docs on disk.
 
 ### smol
 
@@ -130,6 +146,8 @@ and secrets, choices between options with real trade-offs, outputs that need hum
 
 When the tasks run later, spawn the marked agent with `effort: "medium"`. If those
 agents do not exist, use a general-purpose agent with the model from the table.
+The session that runs `tasks.md` leads these agents. For a long unattended run, start it on
+the strongest model you have (`fable` in Claude Code).
 Mark `[P]` when a task can run in parallel (different files, no dependency).
 
 ## 5. Finish
